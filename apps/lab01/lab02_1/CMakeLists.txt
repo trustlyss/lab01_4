@@ -1,4 +1,4 @@
-﻿project("lab01_4")
+﻿project("lab02_1")
 
 include_directories(include)
 
